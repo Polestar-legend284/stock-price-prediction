@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+*.csv
+*.db
+
+# Models
+*.h5
+*.pkl
+*.model
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
